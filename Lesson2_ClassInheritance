@@ -1,0 +1,58 @@
+
+# Parent Class
+class Animal:
+
+    def __init__(self, name):
+        self.name = name
+
+    def eat(self):
+        print(self.name, "is eating.")
+
+    def sleep(self):
+        print(self.name, "is sleeping.")
+
+
+# Child Class 1
+class Dog(Animal):
+
+    def bark(self):
+        print(self.name, "is barking: Woof Woof!")
+
+
+# Child Class 2
+class Cat(Animal):
+
+    def meow(self):
+        print(self.name, "is saying: Meow Meow!")
+
+
+# Child Class 3
+class Lion(Animal):
+
+    def roar(self):
+        print(self.name, "is roaring: ROAR!")
+
+
+# Creating Objects
+dog1 = Dog("Tommy")
+cat1 = Cat("Kitty")
+lion1 = Lion("Simba")
+
+
+# Displaying Results
+print("===== ANIMAL KINGDOM =====")
+
+print("\nDog:")
+dog1.eat()
+dog1.sleep()
+dog1.bark()
+
+print("\nCat:")
+cat1.eat()
+cat1.sleep()
+cat1.meow()
+
+print("\nLion:")
+lion1.eat()
+lion1.sleep()
+lion1.roar()
